@@ -1,0 +1,21 @@
+@'
+
+# Python environments and cache
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+
+# ML datasets and generated features
+ml-service/data/
+
+# Trained model artifacts
+ml-service/models/
+
+# Generated test output
+ml-service/run3_tests.json
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+'@ | Add-Content .gitignore

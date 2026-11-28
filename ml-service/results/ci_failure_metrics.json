@@ -1,0 +1,7 @@
+{
+  "model": "XGBoost",
+  "micro_f1": 0.6154,
+  "macro_f1": 0.3955,
+  "weighted_f1": 0.5996,
+  "hamming_loss": 0.1716
+}
